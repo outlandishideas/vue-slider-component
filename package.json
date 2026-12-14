@@ -12,13 +12,6 @@
     "build-storybook": "storybook build"
   },
   "packageManager": "pnpm@9.2.0",
-  "exports": {
-    ".": {
-      "import": "./dist/vue-3-slider-component.mjs",
-      "require": "./dist/vue-3-slider-component.umd.js",
-      "types": "./lib/typings/index.d.ts"
-    }
-  },
   "types": "./lib/typings/index.d.ts",
   "files": [
     "dist",
